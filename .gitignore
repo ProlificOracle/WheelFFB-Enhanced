@@ -1,0 +1,7 @@
+/target/
+*.exe
+*.pdb
+*.log
+*.csv
+WheelFFB_diag.txt
+WheelFFB_setup.txt
