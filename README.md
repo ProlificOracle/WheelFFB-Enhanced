@@ -20,7 +20,7 @@ Windows x64, DirectInput, the existing WheelFFB-compatible LARP/VODKA runner and
 
 ## Download
 
-[WheelFFB-Enhanced-0.1.0-beta.1.zip](downloads/WheelFFB-Enhanced-0.1.0-beta.1.zip) (binary and corresponding source).
+[WheelFFB-Enhanced-0.1.0-beta.1.zip](https://github.com/ProlificOracle/WheelFFB-Enhanced/releases/download/v0.1.0-beta.1/WheelFFB-Enhanced-0.1.0-beta.1.zip) (binary and corresponding source).
 
 SHA-256: e600f942f5192986e67e7299f0aea825d50d4b493cd38709931c3d0e0ea68cb7
 
